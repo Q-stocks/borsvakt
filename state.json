@@ -100,19 +100,19 @@
       "above200": false,
       "gcross": true,
       "rs_up": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-01"
     },
     "Svensk bank": {
       "above200": true,
       "gcross": true,
       "rs_up": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-01"
     },
     "US Big Tech": {
       "above200": false,
       "gcross": true,
       "rs_up": false,
-      "updated": "2026-11-27"
+      "updated": "2026-12-01"
     }
   },
   "stock_portfolio": {
@@ -236,7 +236,8 @@
       "0001140361-26-043484",
       "0001140361-26-044773",
       "0001140361-26-044952",
-      "0001140361-26-045775"
+      "0001140361-26-045775",
+      "0001140361-26-046128"
     ],
     "MSFT": [
       "0000789019-26-000135",
@@ -671,21 +672,6 @@
   },
   "leadlag_fired": {},
   "exit_alerts": {
-    "AMD:sma50:2026-W47": true,
-    "BICO.ST:sma200:2026-W47": true,
-    "CSCO:sma200:2026-W47": true,
-    "FMM-B.ST:sma50:2026-W47": true,
-    "HTRO.ST:sma200:2026-W47": true,
-    "MRK:sma50:2026-W47": true,
-    "PLTR:sma50:2026-W47": true,
-    "SINCH.ST:sma50:2026-W47": true,
-    "SIVE.ST:sma200:2026-W47": true,
-    "BRAV.ST:sma50:2026-W47": true,
-    "COP:sma50:2026-W47": true,
-    "HTRO.ST:sma50:2026-W47": true,
-    "HOFI.ST:sma50:2026-W47": true,
-    "JNJ:sma50:2026-W47": true,
-    "PLTR:sma200:2026-W47": true,
     "AMD:sma200:2026-W48": true,
     "BICO.ST:sma200:2026-W48": true,
     "BRAV.ST:sma50:2026-W48": true,
@@ -706,7 +692,19 @@
     "PLTR:sma50:2026-W48": true,
     "SPRINT.ST:sma50:2026-W48": true,
     "SCST.ST:sma50:2026-W48": true,
-    "NANEXA.ST:sma50:2026-W48": true
+    "NANEXA.ST:sma50:2026-W48": true,
+    "AMD:sma200:2026-W49": true,
+    "BICO.ST:sma200:2026-W49": true,
+    "BRAV.ST:sma50:2026-W49": true,
+    "CSCO:sma200:2026-W49": true,
+    "HTRO.ST:sma50:2026-W49": true,
+    "MRK:sma50:2026-W49": true,
+    "NANEXA.ST:sma50:2026-W49": true,
+    "PLTR:sma50:2026-W49": true,
+    "SCST.ST:sma50:2026-W49": true,
+    "SINCH.ST:sma50:2026-W49": true,
+    "SIVE.ST:sma200:2026-W49": true,
+    "SPRINT.ST:sma50:2026-W49": true
   },
   "breakout_alerts": {
     "CAT:2026-06-18": true,
@@ -771,6 +769,7 @@
     "NYAB.ST:2026-11-04": true,
     "EMBRAC-B.ST:2026-11-11": true,
     "SCST.ST:2026-11-20": true,
-    "BULTEN.ST:2026-11-27": true
+    "BULTEN.ST:2026-11-27": true,
+    "VSURE.ST:2026-11-30": true
   }
 }
