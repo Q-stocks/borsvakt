@@ -1409,3 +1409,4 @@ ts,date,module,ticker,kind,market,price,meta
 2026-12-01T08:01:31+00:00,2026-12-01,scanner,SPRINT.ST,big_move,SE,3.2200,"{""pct"": -7.7}"
 2026-12-01T08:15:59+00:00,2026-12-01,scanner,SPRINT.ST,volume_spike,SE,3.3100,"{""rvol"": 4.3, ""pct"": -5.2}"
 2026-12-01T08:31:14+00:00,2026-12-01,scanner,BULTEN.ST,volume_spike,SE,97.5000,"{""rvol"": 3.4, ""pct"": 2.1}"
+2026-12-01T15:45:58+00:00,2026-12-01,scanner,AMD,big_move,US,454.5150,"{""pct"": 6.2}"
