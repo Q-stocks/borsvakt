@@ -38,15 +38,15 @@
   },
   "seen_news": {},
   "regime": {
-    "date": "2026-11-02",
-    "risk_on": true,
+    "date": "2026-12-01",
+    "risk_on": false,
     "inverted": false,
-    "curve_spread": 0.96,
+    "curve_spread": 0.78,
     "breadth_pct": 62,
-    "stance": "Offensivt: momentum, sektorrotation och PEAD har medvind. Trendföljningen ligger kvar som bas."
+    "stance": "Defensivt: luta dig mot trendföljning och kvalitetsfiltret. Momentum/sektorer kan ge falska utbrott."
   },
   "sectors": {
-    "updated": "2026-11-02",
+    "updated": "2026-12-01",
     "held": [
       "US Energy",
       "Hälsovård",
@@ -55,42 +55,42 @@
     "leaders": [
       {
         "name": "US Energy",
-        "r12": 66.2,
+        "r12": 48.4,
         "above": true
       },
       {
         "name": "Hälsovård",
-        "r12": 21.0,
+        "r12": 20.7,
         "above": true
       },
       {
         "name": "Bank/finans",
-        "r12": 26.2,
-        "above": true
-      },
-      {
-        "name": "Verkstad",
-        "r12": 21.1,
-        "above": false
-      },
-      {
-        "name": "US Financials",
-        "r12": 8.5,
+        "r12": 27.7,
         "above": true
       },
       {
         "name": "Industri/teknik",
-        "r12": -3.0,
+        "r12": 3.5,
         "above": true
       },
       {
-        "name": "US Tech",
-        "r12": -0.6,
+        "name": "Verkstad",
+        "r12": 19.8,
+        "above": false
+      },
+      {
+        "name": "US Financials",
+        "r12": 4.1,
         "above": false
       },
       {
         "name": "Fastighet",
-        "r12": -15.5,
+        "r12": -5.8,
+        "above": true
+      },
+      {
+        "name": "US Tech",
+        "r12": -5.3,
         "above": false
       }
     ]
@@ -119,47 +119,47 @@
     "Sverige": [
       "NANEXA.ST",
       "YUBICO.ST",
-      "SPRINT.ST",
-      "SIVE.ST",
-      "KJELL.ST",
       "MORROW.ST",
-      "FMM-B.ST",
       "EGTX.ST",
       "BULTEN.ST",
-      "HOFI.ST"
+      "SUS.ST",
+      "KJELL.ST",
+      "FMM-B.ST",
+      "BONEX.ST",
+      "SPRINT.ST"
     ],
     "USA": [
-      "AMD",
-      "LLY",
-      "MRK",
       "COP",
       "AMGN",
+      "ABBV",
+      "LLY",
+      "V",
+      "AMD",
       "TMO",
+      "MRK",
       "JNJ",
-      "PLTR",
-      "AAPL",
-      "CSCO"
+      "AAPL"
     ],
     "Multifaktor-Sverige": [
-      "HTRO.ST",
-      "BICO.ST",
-      "GETI-B.ST",
       "VIMIAN.ST",
-      "CLAS-B.ST",
-      "INWI.ST",
-      "EMBRAC-B.ST",
-      "SINCH.ST",
       "SECT-B.ST",
-      "INSTAL.ST"
+      "INSTAL.ST",
+      "ARJO-B.ST",
+      "GETI-B.ST",
+      "HTRO.ST",
+      "EMBRAC-B.ST",
+      "INWI.ST",
+      "SWED-A.ST",
+      "CLAS-B.ST"
     ],
     "Sverige Stora": [
       "YUBICO.ST",
       "MORROW.ST",
-      "FMM-B.ST",
       "EGTX.ST",
-      "BRAV.ST",
-      "HTRO.ST",
+      "FMM-B.ST",
       "BONEX.ST",
+      "BTS-B.ST",
+      "BRAV.ST",
       "SCST.ST",
       "HOFI.ST",
       "VESTUM.ST"
