@@ -1406,3 +1406,4 @@ ts,date,module,ticker,kind,market,price,meta
 2026-12-01T06:18:12+00:00,2026-12-01,stocks,V,buy,US,428.7500,{}
 2026-12-01T06:18:25+00:00,2026-12-01,multifactor,ARJO-B.ST,buy,SE,37.5600,{}
 2026-12-01T06:18:25+00:00,2026-12-01,multifactor,SWED-A.ST,buy,SE,410.1000,{}
+2026-12-01T08:01:31+00:00,2026-12-01,scanner,SPRINT.ST,big_move,SE,3.2200,"{""pct"": -7.7}"
