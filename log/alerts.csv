@@ -1417,3 +1417,4 @@ ts,date,module,ticker,kind,market,price,meta
 2026-12-01T23:47:16+00:00,2026-12-01,breakout,ACAD.ST,breakout,SE,135.6000,"{""rvol"": 11.2, ""run_up"": 0.307}"
 2026-12-02T08:01:27+00:00,2026-12-02,scanner,SCST.ST,big_move,SE,178.0000,"{""pct"": 6.3}"
 2026-12-02T08:15:58+00:00,2026-12-02,scanner,SCST.ST,volume_spike,SE,179.6000,"{""rvol"": 3.3, ""pct"": 7.3}"
+2026-12-02T10:01:25+00:00,2026-12-02,scanner,SPRINT.ST,big_move,SE,3.2500,"{""pct"": -6.1}"
