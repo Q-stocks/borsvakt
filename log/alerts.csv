@@ -1420,3 +1420,5 @@ ts,date,module,ticker,kind,market,price,meta
 2026-12-02T10:01:25+00:00,2026-12-02,scanner,SPRINT.ST,big_move,SE,3.2500,"{""pct"": -6.1}"
 2026-12-02T11:01:27+00:00,2026-12-02,scanner,KJELL.ST,volume_spike,SE,17.6000,"{""rvol"": 8.8, ""pct"": -2.8}"
 2026-12-02T14:45:58+00:00,2026-12-02,scanner,LLY,volume_spike,US,1418.2400,"{""rvol"": 3.3, ""pct"": 3.0}"
+2026-12-03T03:17:04+00:00,2026-12-03,pead,CRM,entry,US,192.3700,"{""surprise"": 20.12, ""reaction"": -1.0643266290988884}"
+2026-12-03T03:17:12+00:00,2026-12-03,exits,FMM-B.ST,ma50_break,SE,117.0000,"{""sma50"": 117.5099, ""sma200"": 93.3895, ""dd_pct"": -7.19}"

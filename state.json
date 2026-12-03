@@ -88,19 +88,19 @@
       "above200": false,
       "gcross": true,
       "rs_up": false,
-      "updated": "2026-12-01"
+      "updated": "2026-12-03"
     },
     "Svensk bank": {
       "above200": true,
       "gcross": true,
       "rs_up": false,
-      "updated": "2026-12-01"
+      "updated": "2026-12-03"
     },
     "US Big Tech": {
       "above200": false,
       "gcross": true,
       "rs_up": false,
-      "updated": "2026-12-01"
+      "updated": "2026-12-03"
     }
   },
   "stock_portfolio": {
@@ -649,6 +649,12 @@
         "surprise": 2.16,
         "reaction": 5.994614075724658,
         "entry_logged": "2026-11-24"
+      },
+      "CRM": {
+        "report": "2026-12-02",
+        "surprise": 20.12,
+        "reaction": -1.0643266290988884,
+        "entry_logged": "2026-12-03"
       }
     },
     "Sverige": {
@@ -698,7 +704,8 @@
     "AMD:sma50:2026-W49": true,
     "HOFI.ST:sma50:2026-W49": true,
     "JNJ:sma50:2026-W49": true,
-    "TMO:sma50:2026-W49": true
+    "TMO:sma50:2026-W49": true,
+    "FMM-B.ST:sma50:2026-W49": true
   },
   "breakout_alerts": {
     "CAT:2026-06-18": true,
