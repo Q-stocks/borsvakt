@@ -1430,3 +1430,6 @@ ts,date,module,ticker,kind,market,price,meta
 2026-12-03T08:15:56+00:00,2026-12-03,scanner,KJELL.ST,volume_spike,SE,19.0000,"{""rvol"": 7.9, ""pct"": 5.0}"
 2026-12-03T08:15:58+00:00,2026-12-03,scanner,YUBICO.ST,volume_spike,SE,212.6000,"{""rvol"": 6.6, ""pct"": 8.1}"
 2026-12-03T16:01:30+00:00,2026-12-03,scanner,AMD,big_move,US,487.2100,"{""pct"": 6.4}"
+2026-12-04T04:53:49+00:00,2026-12-04,exits,INWI.ST,ma50_break,SE,188.4000,"{""sma50"": 190.4, ""sma200"": 164.6354, ""dd_pct"": -5.99}"
+2026-12-04T04:53:51+00:00,2026-12-04,exits,SPRINT.ST,ma200_break,SE,3.1800,"{""sma50"": 3.5524, ""sma200"": 3.287, ""dd_pct"": -21.48}"
+2026-12-04T04:54:47+00:00,2026-12-04,breakout,HNSA.ST,breakout,SE,52.8500,"{""rvol"": 2.2, ""run_up"": 0.514}"
