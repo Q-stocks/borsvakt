@@ -1440,3 +1440,4 @@ ts,date,module,ticker,kind,market,price,meta
 2026-12-04T08:16:02+00:00,2026-12-04,scanner,INWI.ST,volume_spike,SE,185.5000,"{""rvol"": 3.6, ""pct"": -1.5}"
 2026-12-04T14:31:12+00:00,2026-12-04,scanner,NVDA,big_move,US,139.5200,"{""pct"": -7.3}"
 2026-12-04T14:31:14+00:00,2026-12-04,scanner,AMD,big_move,US,458.6250,"{""pct"": -6.5}"
+2026-12-04T14:45:56+00:00,2026-12-04,scanner,NVDA,volume_spike,US,139.0100,"{""rvol"": 3.8, ""pct"": -7.7}"
