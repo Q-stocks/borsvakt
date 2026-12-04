@@ -1433,3 +1433,5 @@ ts,date,module,ticker,kind,market,price,meta
 2026-12-04T04:53:49+00:00,2026-12-04,exits,INWI.ST,ma50_break,SE,188.4000,"{""sma50"": 190.4, ""sma200"": 164.6354, ""dd_pct"": -5.99}"
 2026-12-04T04:53:51+00:00,2026-12-04,exits,SPRINT.ST,ma200_break,SE,3.1800,"{""sma50"": 3.5524, ""sma200"": 3.287, ""dd_pct"": -21.48}"
 2026-12-04T04:54:47+00:00,2026-12-04,breakout,HNSA.ST,breakout,SE,52.8500,"{""rvol"": 2.2, ""run_up"": 0.514}"
+2026-12-04T08:01:30+00:00,2026-12-04,scanner,YUBICO.ST,big_move,SE,227.4000,"{""pct"": 18.6}"
+2026-12-04T08:01:33+00:00,2026-12-04,scanner,BRAV.ST,big_move,SE,145.5000,"{""pct"": -7.1}"
