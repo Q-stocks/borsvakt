@@ -1441,3 +1441,4 @@ ts,date,module,ticker,kind,market,price,meta
 2026-12-04T14:31:12+00:00,2026-12-04,scanner,NVDA,big_move,US,139.5200,"{""pct"": -7.3}"
 2026-12-04T14:31:14+00:00,2026-12-04,scanner,AMD,big_move,US,458.6250,"{""pct"": -6.5}"
 2026-12-04T14:45:56+00:00,2026-12-04,scanner,NVDA,volume_spike,US,139.0100,"{""rvol"": 3.8, ""pct"": -7.7}"
+2026-12-04T21:48:34+00:00,2026-12-04,exits,COP,ma50_break,US,137.3300,"{""sma50"": 137.6811, ""sma200"": 123.8803, ""dd_pct"": -10.26}"

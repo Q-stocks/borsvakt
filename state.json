@@ -96,7 +96,7 @@
   },
   "sector_trend": {
     "Svensk verkstad": {
-      "above200": false,
+      "above200": true,
       "gcross": true,
       "rs_up": false,
       "updated": "2026-12-04"
@@ -408,7 +408,8 @@
       "0001696841-26-000014",
       "0001197647-26-000011",
       "0001197647-26-000013",
-      "0001696841-26-000016"
+      "0001696841-26-000016",
+      "0001197647-26-000015"
     ],
     "JPM": [
       "0001193125-26-258526",
@@ -719,7 +720,8 @@
     "TMO:sma50:2026-W49": true,
     "FMM-B.ST:sma50:2026-W49": true,
     "INWI.ST:sma50:2026-W49": true,
-    "SPRINT.ST:sma200:2026-W49": true
+    "SPRINT.ST:sma200:2026-W49": true,
+    "COP:sma50:2026-W49": true
   },
   "breakout_alerts": {
     "CAT:2026-06-18": true,
