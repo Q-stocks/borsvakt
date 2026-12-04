@@ -1435,3 +1435,6 @@ ts,date,module,ticker,kind,market,price,meta
 2026-12-04T04:54:47+00:00,2026-12-04,breakout,HNSA.ST,breakout,SE,52.8500,"{""rvol"": 2.2, ""run_up"": 0.514}"
 2026-12-04T08:01:30+00:00,2026-12-04,scanner,YUBICO.ST,big_move,SE,227.4000,"{""pct"": 18.6}"
 2026-12-04T08:01:33+00:00,2026-12-04,scanner,BRAV.ST,big_move,SE,145.5000,"{""pct"": -7.1}"
+2026-12-04T08:16:00+00:00,2026-12-04,scanner,YUBICO.ST,volume_spike,SE,233.2000,"{""rvol"": 3.1, ""pct"": 21.6}"
+2026-12-04T08:16:01+00:00,2026-12-04,scanner,CLAS-B.ST,volume_spike,SE,531.5000,"{""rvol"": 7.4, ""pct"": 2.6}"
+2026-12-04T08:16:02+00:00,2026-12-04,scanner,INWI.ST,volume_spike,SE,185.5000,"{""rvol"": 3.6, ""pct"": -1.5}"
