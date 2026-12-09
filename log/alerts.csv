@@ -1456,3 +1456,4 @@ ts,date,module,ticker,kind,market,price,meta
 2026-12-08T03:41:48+00:00,2026-12-08,exits,NANEXA.ST,ma50_break,SE,9.5200,"{""sma50"": 10.2708, ""sma200"": 5.7368, ""dd_pct"": -21.71}"
 2026-12-08T03:41:49+00:00,2026-12-08,exits,SPRINT.ST,ma200_break,SE,3.0700,"{""sma50"": 3.5584, ""sma200"": 3.2957, ""dd_pct"": -24.2}"
 2026-12-08T09:31:16+00:00,2026-12-08,scanner,SPRINT.ST,big_move,SE,2.8300,"{""pct"": -6.9}"
+2026-12-09T08:15:57+00:00,2026-12-09,scanner,INWI.ST,volume_spike,SE,182.0000,"{""rvol"": 6.9, ""pct"": -2.9}"
