@@ -1470,3 +1470,4 @@ ts,date,module,ticker,kind,market,price,meta
 2026-12-12T10:39:39+00:00,2026-12-12,exits,INSTAL.ST,ma50_break,SE,41.4200,"{""sma50"": 41.9124, ""sma200"": 38.2965, ""dd_pct"": -5.13}"
 2026-12-12T10:39:42+00:00,2026-12-12,exits,SWED-A.ST,ma50_break,SE,402.4000,"{""sma50"": 404.276, ""sma200"": 364.917, ""dd_pct"": -5.07}"
 2026-12-12T10:40:23+00:00,2026-12-12,breakout,LOGI-B.ST,breakout,SE,16.9400,"{""rvol"": 3.4, ""run_up"": 0.37}"
+2026-12-14T08:01:26+00:00,2026-12-14,scanner,BTS-B.ST,big_move,SE,300.0000,"{""pct"": 6.8}"
