@@ -71,21 +71,21 @@
   "sector_trend": {
     "Svensk verkstad": {
       "above200": false,
-      "gcross": false,
+      "gcross": true,
       "rs_up": false,
-      "updated": "2026-12-12"
+      "updated": "2026-12-15"
     },
     "Svensk bank": {
       "above200": true,
       "gcross": true,
       "rs_up": false,
-      "updated": "2026-12-12"
+      "updated": "2026-12-15"
     },
     "US Big Tech": {
       "above200": false,
       "gcross": true,
       "rs_up": false,
-      "updated": "2026-12-12"
+      "updated": "2026-12-15"
     }
   },
   "stock_portfolio": {
@@ -683,32 +683,18 @@
         "surprise": 14.51,
         "reaction": -0.3086899269786225,
         "entry_logged": "2026-12-12"
+      },
+      "ORCL": {
+        "report": "2026-12-14",
+        "surprise": 7.96,
+        "reaction": 2.575637275339804,
+        "entry_logged": "2026-12-15"
       }
     },
     "Sverige": {}
   },
   "leadlag_fired": {},
   "exit_alerts": {
-    "AMD:sma200:2026-W49": true,
-    "BICO.ST:sma200:2026-W49": true,
-    "BRAV.ST:sma50:2026-W49": true,
-    "CSCO:sma200:2026-W49": true,
-    "HTRO.ST:sma50:2026-W49": true,
-    "MRK:sma50:2026-W49": true,
-    "NANEXA.ST:sma50:2026-W49": true,
-    "PLTR:sma50:2026-W49": true,
-    "SCST.ST:sma50:2026-W49": true,
-    "SINCH.ST:sma50:2026-W49": true,
-    "SIVE.ST:sma200:2026-W49": true,
-    "SPRINT.ST:sma50:2026-W49": true,
-    "AMD:sma50:2026-W49": true,
-    "HOFI.ST:sma50:2026-W49": true,
-    "JNJ:sma50:2026-W49": true,
-    "TMO:sma50:2026-W49": true,
-    "FMM-B.ST:sma50:2026-W49": true,
-    "INWI.ST:sma50:2026-W49": true,
-    "SPRINT.ST:sma200:2026-W49": true,
-    "COP:sma50:2026-W49": true,
     "AMD:sma200:2026-W50": true,
     "COP:sma50:2026-W50": true,
     "HOFI.ST:sma50:2026-W50": true,
@@ -723,7 +709,23 @@
     "JNJ:sma50:2026-W50": true,
     "TMO:sma50:2026-W50": true,
     "INSTAL.ST:sma50:2026-W50": true,
-    "SWED-A.ST:sma50:2026-W50": true
+    "SWED-A.ST:sma50:2026-W50": true,
+    "AAPL:sma50:2026-W51": true,
+    "ABBV:sma50:2026-W51": true,
+    "AMD:sma200:2026-W51": true,
+    "BRAV.ST:sma50:2026-W51": true,
+    "COP:sma50:2026-W51": true,
+    "FMM-B.ST:sma50:2026-W51": true,
+    "HOFI.ST:sma50:2026-W51": true,
+    "HTRO.ST:sma50:2026-W51": true,
+    "INSTAL.ST:sma50:2026-W51": true,
+    "INWI.ST:sma50:2026-W51": true,
+    "JNJ:sma50:2026-W51": true,
+    "MRK:sma50:2026-W51": true,
+    "NANEXA.ST:sma50:2026-W51": true,
+    "SPRINT.ST:sma200:2026-W51": true,
+    "SWED-A.ST:sma50:2026-W51": true,
+    "TMO:sma50:2026-W51": true
   },
   "breakout_alerts": {
     "CAT:2026-06-18": true,
