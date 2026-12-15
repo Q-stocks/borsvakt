@@ -1495,3 +1495,4 @@ ts,date,module,ticker,kind,market,price,meta
 2026-12-15T08:01:28+00:00,2026-12-15,scanner,SPRINT.ST,big_move,SE,2.6200,"{""pct"": -6.4}"
 2026-12-15T08:01:28+00:00,2026-12-15,scanner,BTS-B.ST,big_move,SE,319.0000,"{""pct"": 13.5}"
 2026-12-15T08:16:00+00:00,2026-12-15,scanner,KJELL.ST,volume_spike,SE,19.4000,"{""rvol"": 4.8, ""pct"": 2.1}"
+2026-12-15T08:31:06+00:00,2026-12-15,scanner,BULTEN.ST,volume_spike,SE,98.8000,"{""rvol"": 3.2, ""pct"": 2.9}"
