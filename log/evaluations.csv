@@ -4898,3 +4898,13 @@ pead:AVGO:entry:2026-12-11,pead,AVGO,entry,2026-12-11,US,1,-0.764,-1.1144,0.3505
 exits:AAPL:ma50_break:2026-12-11,exits,AAPL,ma50_break,2026-12-11,US,1,-1.7658,-1.1144,-0.6514,SPY
 exits:JNJ:ma50_break:2026-12-11,exits,JNJ,ma50_break,2026-12-11,US,1,0.4101,-1.1144,1.5245,SPY
 exits:TMO:ma50_break:2026-12-11,exits,TMO,ma50_break,2026-12-11,US,1,0.1564,-1.1144,1.2708,SPY
+scanner:MYCR.ST:volume_spike:2026-09-16,scanner,MYCR.ST,volume_spike,2026-09-16,SE,60,-5.3333,3.435,-8.7684,^OMX
+scanner:SPRINT.ST:volume_spike:2026-09-16,scanner,SPRINT.ST,volume_spike,2026-09-16,SE,60,-2.069,3.435,-5.504,^OMX
+scanner:SIVE.ST:big_move:2026-09-16,scanner,SIVE.ST,big_move,2026-09-16,SE,60,-53.9188,3.435,-57.3539,^OMX
+scanner:AMD:volume_spike:2026-09-16,scanner,AMD,volume_spike,2026-09-16,US,60,-20.4976,-6.4721,-14.0254,SPY
+exits:GS:ma200_break:2026-09-16,exits,GS,ma200_break,2026-09-16,US,60,-15.2089,-6.4721,-8.7367,SPY
+breakout:BILL.ST:breakout:2026-09-16,breakout,BILL.ST,breakout,2026-09-16,SE,60,3.6375,3.435,0.2024,^OMX
+scanner:YUBICO.ST:volume_spike:2026-12-07,scanner,YUBICO.ST,volume_spike,2026-12-07,SE,5,0.8382,-1.9485,2.7867,^OMX
+scanner:SPRINT.ST:volume_spike:2026-12-07,scanner,SPRINT.ST,volume_spike,2026-12-07,SE,5,-12.171,-1.9485,-10.2226,^OMX
+exits:FMM-B.ST:ma50_break:2026-12-11,exits,FMM-B.ST,ma50_break,2026-12-11,SE,1,2.2321,0.1116,2.1205,^OMX
+scanner:INWI.ST:volume_spike:2026-12-11,scanner,INWI.ST,volume_spike,2026-12-11,SE,1,0.0,0.1116,-0.1116,^OMX
