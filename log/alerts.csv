@@ -1500,3 +1500,4 @@ ts,date,module,ticker,kind,market,price,meta
 2026-12-16T05:02:31+00:00,2026-12-16,breakout,BTS-B.ST,breakout,SE,322.5000,"{""rvol"": 5.8, ""run_up"": 0.42}"
 2026-12-16T08:01:08+00:00,2026-12-16,scanner,SUS.ST,big_move,SE,77.6000,"{""pct"": 6.9}"
 2026-12-16T08:15:48+00:00,2026-12-16,scanner,KJELL.ST,volume_spike,SE,19.7000,"{""rvol"": 4.1, ""pct"": 2.1}"
+2026-12-16T14:30:59+00:00,2026-12-16,scanner,AMD,big_move,US,441.8095,"{""pct"": 6.3}"
