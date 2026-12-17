@@ -1511,3 +1511,5 @@ ts,date,module,ticker,kind,market,price,meta
 2026-12-17T13:01:12+00:00,2026-12-17,scanner,SPRINT.ST,big_move,SE,2.8000,"{""pct"": 6.5}"
 2026-12-17T14:31:00+00:00,2026-12-17,scanner,NVDA,big_move,US,132.1900,"{""pct"": 7.2}"
 2026-12-17T14:31:04+00:00,2026-12-17,scanner,MRK,volume_spike,US,138.9450,"{""rvol"": 3.8, ""pct"": 3.5}"
+2026-12-17T14:45:43+00:00,2026-12-17,scanner,NVDA,volume_spike,US,134.0650,"{""rvol"": 4.6, ""pct"": 8.7}"
+2026-12-17T14:45:47+00:00,2026-12-17,scanner,AMD,big_move,US,485.4299,"{""pct"": 6.8}"
