@@ -1513,3 +1513,4 @@ ts,date,module,ticker,kind,market,price,meta
 2026-12-17T14:31:04+00:00,2026-12-17,scanner,MRK,volume_spike,US,138.9450,"{""rvol"": 3.8, ""pct"": 3.5}"
 2026-12-17T14:45:43+00:00,2026-12-17,scanner,NVDA,volume_spike,US,134.0650,"{""rvol"": 4.6, ""pct"": 8.7}"
 2026-12-17T14:45:47+00:00,2026-12-17,scanner,AMD,big_move,US,485.4299,"{""pct"": 6.8}"
+2026-12-17T15:16:03+00:00,2026-12-17,scanner,BONEX.ST,big_move,SE,341.0000,"{""pct"": -6.3}"
