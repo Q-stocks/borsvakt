@@ -1508,3 +1508,4 @@ ts,date,module,ticker,kind,market,price,meta
 2026-12-17T08:15:54+00:00,2026-12-17,scanner,HTRO.ST,volume_spike,SE,41.5300,"{""rvol"": 4.1, ""pct"": 6.2}"
 2026-12-17T08:30:54+00:00,2026-12-17,scanner,NANEXA.ST,volume_spike,SE,9.5700,"{""rvol"": 3.1, ""pct"": 2.5}"
 2026-12-17T11:15:45+00:00,2026-12-17,scanner,YUBICO.ST,big_move,SE,267.2000,"{""pct"": 6.4}"
+2026-12-17T13:01:12+00:00,2026-12-17,scanner,SPRINT.ST,big_move,SE,2.8000,"{""pct"": 6.5}"
