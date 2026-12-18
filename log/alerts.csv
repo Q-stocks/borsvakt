@@ -1521,3 +1521,6 @@ ts,date,module,ticker,kind,market,price,meta
 2026-12-18T08:15:45+00:00,2026-12-18,scanner,BONEX.ST,volume_spike,SE,327.8000,"{""rvol"": 5.9, ""pct"": -9.9}"
 2026-12-18T08:31:00+00:00,2026-12-18,scanner,SUS.ST,volume_spike,SE,76.8000,"{""rvol"": 3.4, ""pct"": -3.8}"
 2026-12-18T08:31:01+00:00,2026-12-18,scanner,HOFI.ST,volume_spike,SE,190.5000,"{""rvol"": 3.0, ""pct"": 2.2}"
+2026-12-18T14:45:50+00:00,2026-12-18,scanner,NVDA,volume_spike,US,135.6000,"{""rvol"": 3.3, ""pct"": -1.6}"
+2026-12-18T14:45:51+00:00,2026-12-18,scanner,LLY,volume_spike,US,1292.8900,"{""rvol"": 6.1, ""pct"": -2.4}"
+2026-12-18T14:46:01+00:00,2026-12-18,scanner,MRK,volume_spike,US,135.3100,"{""rvol"": 6.6, ""pct"": -1.9}"
