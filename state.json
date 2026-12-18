@@ -107,7 +107,7 @@
     },
     "US Big Tech": {
       "above200": false,
-      "gcross": true,
+      "gcross": false,
       "rs_up": false,
       "updated": "2026-12-18"
     }
@@ -760,7 +760,8 @@
     "COP:sma200:2026-W51": true,
     "HTRO.ST:sma200:2026-W51": true,
     "LLY:sma50:2026-W51": true,
-    "AMD:drawdown:2026-W51": true
+    "AMD:drawdown:2026-W51": true,
+    "CLAS-B.ST:sma50:2026-W51": true
   },
   "breakout_alerts": {
     "CAT:2026-06-18": true,
@@ -831,6 +832,9 @@
     "HNSA.ST:2026-12-02": true,
     "RUG.ST:2026-12-08": true,
     "LOGI-B.ST:2026-12-11": true,
-    "BTS-B.ST:2026-12-14": true
+    "BTS-B.ST:2026-12-14": true,
+    "CCI:2026-12-18": true,
+    "CCL:2026-12-18": true,
+    "FTNT:2026-12-18": true
   }
 }

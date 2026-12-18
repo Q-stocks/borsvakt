@@ -1525,3 +1525,7 @@ ts,date,module,ticker,kind,market,price,meta
 2026-12-18T14:45:51+00:00,2026-12-18,scanner,LLY,volume_spike,US,1292.8900,"{""rvol"": 6.1, ""pct"": -2.4}"
 2026-12-18T14:46:01+00:00,2026-12-18,scanner,MRK,volume_spike,US,135.3100,"{""rvol"": 6.6, ""pct"": -1.9}"
 2026-12-18T15:15:52+00:00,2026-12-18,scanner,YUBICO.ST,big_move,SE,274.8000,"{""pct"": 6.8}"
+2026-12-18T23:50:34+00:00,2026-12-18,exits,CLAS-B.ST,ma50_break,SE,514.5000,"{""sma50"": 514.646, ""sma200"": 433.7133, ""dd_pct"": -7.88}"
+2026-12-18T23:51:04+00:00,2026-12-18,breakout,CCI,breakout,US,90.0300,"{""rvol"": 2.1, ""run_up"": 0.315}"
+2026-12-18T23:51:05+00:00,2026-12-18,breakout,CCL,breakout,US,31.2500,"{""rvol"": 4.7, ""run_up"": 0.36}"
+2026-12-18T23:51:05+00:00,2026-12-18,breakout,FTNT,breakout,US,189.8200,"{""rvol"": 3.1, ""run_up"": 0.503}"

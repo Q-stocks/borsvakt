@@ -4986,3 +4986,11 @@ scanner:AMD:big_move:2026-12-16,scanner,AMD,big_move,2026-12-16,US,1,11.603,3.30
 exits:AMD:ma50_break:2026-12-16,exits,AMD,ma50_break,2026-12-16,US,1,11.603,3.3024,8.3006,SPY
 exits:COP:ma200_break:2026-12-16,exits,COP,ma200_break,2026-12-16,US,1,2.8574,3.3024,-0.4451,SPY
 exits:LLY:ma50_break:2026-12-16,exits,LLY,ma50_break,2026-12-16,US,1,-0.459,3.3024,-3.7615,SPY
+exits:BRAV.ST:ma50_break:2026-12-10,exits,BRAV.ST,ma50_break,2026-12-10,SE,5,2.983,-2.1397,5.1227,^OMX
+breakout:RUG.ST:breakout:2026-12-10,breakout,RUG.ST,breakout,2026-12-10,SE,5,1.0405,-2.1397,3.1801,^OMX
+scanner:NANEXA.ST:volume_spike:2026-12-10,scanner,NANEXA.ST,volume_spike,2026-12-10,SE,5,6.0606,-2.1397,8.2003,^OMX
+exits:SCST.ST:ma50_break:2026-12-16,exits,SCST.ST,ma50_break,2026-12-16,SE,1,0.3476,1.0738,-0.7262,^OMX
+breakout:BTS-B.ST:breakout:2026-12-16,breakout,BTS-B.ST,breakout,2026-12-16,SE,1,0.9419,1.0738,-0.1319,^OMX
+scanner:SUS.ST:big_move:2026-12-16,scanner,SUS.ST,big_move,2026-12-16,SE,1,-4.1954,1.0738,-5.2692,^OMX
+scanner:KJELL.ST:volume_spike:2026-12-16,scanner,KJELL.ST,volume_spike,2026-12-16,SE,1,-0.505,1.0738,-1.5789,^OMX
+exits:HTRO.ST:ma200_break:2026-12-16,exits,HTRO.ST,ma200_break,2026-12-16,SE,1,5.5754,1.0738,4.5015,^OMX
