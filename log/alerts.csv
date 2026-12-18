@@ -1517,3 +1517,5 @@ ts,date,module,ticker,kind,market,price,meta
 2026-12-17T16:30:57+00:00,2026-12-17,scanner,BONEX.ST,volume_spike,SE,332.2000,"{""rvol"": 3.2, ""pct"": -8.7}"
 2026-12-18T00:00:05+00:00,2026-12-18,exits,AMD,drawdown,US,507.1800,"{""sma50"": 496.189, ""sma200"": 450.7804, ""dd_pct"": -21.9}"
 2026-12-18T08:01:05+00:00,2026-12-18,scanner,BONEX.ST,big_move,SE,332.0000,"{""pct"": -8.8}"
+2026-12-18T08:15:43+00:00,2026-12-18,scanner,INSTAL.ST,volume_spike,SE,44.3800,"{""rvol"": 8.1, ""pct"": 6.9}"
+2026-12-18T08:15:45+00:00,2026-12-18,scanner,BONEX.ST,volume_spike,SE,327.8000,"{""rvol"": 5.9, ""pct"": -9.9}"
