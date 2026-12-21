@@ -1529,3 +1529,7 @@ ts,date,module,ticker,kind,market,price,meta
 2026-12-18T23:51:04+00:00,2026-12-18,breakout,CCI,breakout,US,90.0300,"{""rvol"": 2.1, ""run_up"": 0.315}"
 2026-12-18T23:51:05+00:00,2026-12-18,breakout,CCL,breakout,US,31.2500,"{""rvol"": 4.7, ""run_up"": 0.36}"
 2026-12-18T23:51:05+00:00,2026-12-18,breakout,FTNT,breakout,US,189.8200,"{""rvol"": 3.1, ""run_up"": 0.503}"
+2026-12-21T08:15:48+00:00,2026-12-21,scanner,NANEXA.ST,volume_spike,SE,9.6800,"{""rvol"": 4.1, ""pct"": -1.6}"
+2026-12-21T08:15:49+00:00,2026-12-21,scanner,SPRINT.ST,volume_spike,SE,2.5000,"{""rvol"": 6.7, ""pct"": -6.0}"
+2026-12-21T08:15:50+00:00,2026-12-21,scanner,SCST.ST,volume_spike,SE,166.0000,"{""rvol"": 6.9, ""pct"": -4.4}"
+2026-12-21T08:15:51+00:00,2026-12-21,scanner,BONEX.ST,volume_spike,SE,274.8000,"{""rvol"": 29.3, ""pct"": -15.3}"
