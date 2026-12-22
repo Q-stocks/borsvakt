@@ -1548,3 +1548,6 @@ ts,date,module,ticker,kind,market,price,meta
 2026-12-22T02:16:25+00:00,2026-12-22,exits,SPRINT.ST,ma200_break,SE,2.6600,"{""sma50"": 3.4172, ""sma200"": 3.3338, ""dd_pct"": -34.32}"
 2026-12-22T02:16:26+00:00,2026-12-22,exits,SWED-A.ST,ma50_break,SE,387.9000,"{""sma50"": 402.77, ""sma200"": 366.9563, ""dd_pct"": -8.49}"
 2026-12-22T08:00:59+00:00,2026-12-22,scanner,BONEX.ST,big_move,SE,281.8000,"{""pct"": -13.2}"
+2026-12-22T08:15:53+00:00,2026-12-22,scanner,KJELL.ST,volume_spike,SE,19.2000,"{""rvol"": 5.0, ""pct"": -2.0}"
+2026-12-22T08:15:53+00:00,2026-12-22,scanner,EGTX.ST,volume_spike,SE,11.2200,"{""rvol"": 5.6, ""pct"": 3.9}"
+2026-12-22T08:15:56+00:00,2026-12-22,scanner,SUS.ST,volume_spike,SE,80.6500,"{""rvol"": 21.7, ""pct"": 5.1}"
