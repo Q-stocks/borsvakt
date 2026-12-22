@@ -99,7 +99,7 @@
   },
   "sector_trend": {
     "Svensk verkstad": {
-      "above200": false,
+      "above200": true,
       "gcross": false,
       "rs_up": false,
       "updated": "2026-12-22"
@@ -753,7 +753,11 @@
     "NANEXA.ST:sma50:2026-W52": true,
     "SCST.ST:sma50:2026-W52": true,
     "SPRINT.ST:sma200:2026-W52": true,
-    "SWED-A.ST:sma50:2026-W52": true
+    "SWED-A.ST:sma50:2026-W52": true,
+    "AMD:sma50:2026-W52": true,
+    "BONEX.ST:sma50:2026-W52": true,
+    "CLAS-B.ST:sma50:2026-W52": true,
+    "HTRO.ST:sma50:2026-W52": true
   },
   "breakout_alerts": {
     "CAT:2026-06-18": true,
@@ -827,6 +831,7 @@
     "BTS-B.ST:2026-12-14": true,
     "CCI:2026-12-18": true,
     "CCL:2026-12-18": true,
-    "FTNT:2026-12-18": true
+    "FTNT:2026-12-18": true,
+    "PCELL.ST:2026-12-22": true
   }
 }
