@@ -1558,3 +1558,5 @@ ts,date,module,ticker,kind,market,price,meta
 2026-12-22T22:37:10+00:00,2026-12-22,exits,CLAS-B.ST,ma50_break,SE,517.5000,"{""sma50"": 519.03, ""sma200"": 436.2744, ""dd_pct"": -7.34}"
 2026-12-22T22:37:11+00:00,2026-12-22,exits,HTRO.ST,ma50_break,SE,39.8500,"{""sma50"": 40.4648, ""sma200"": 39.4242, ""dd_pct"": -15.71}"
 2026-12-22T22:37:59+00:00,2026-12-22,breakout,PCELL.ST,breakout,SE,21.1600,"{""rvol"": 2.1, ""run_up"": 0.311}"
+2026-12-23T08:00:59+00:00,2026-12-23,scanner,BONEX.ST,big_move,SE,300.8000,"{""pct"": 6.1}"
+2026-12-23T08:01:01+00:00,2026-12-23,scanner,YUBICO.ST,big_move,SE,296.2000,"{""pct"": 7.9}"
