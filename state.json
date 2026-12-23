@@ -101,19 +101,19 @@
       "above200": true,
       "gcross": false,
       "rs_up": false,
-      "updated": "2026-12-22"
+      "updated": "2026-12-23"
     },
     "Svensk bank": {
       "above200": true,
       "gcross": true,
       "rs_up": false,
-      "updated": "2026-12-22"
+      "updated": "2026-12-23"
     },
     "US Big Tech": {
       "above200": false,
       "gcross": false,
       "rs_up": false,
-      "updated": "2026-12-22"
+      "updated": "2026-12-23"
     }
   },
   "stock_portfolio": {
