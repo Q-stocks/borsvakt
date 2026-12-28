@@ -1563,3 +1563,5 @@ ts,date,module,ticker,kind,market,price,meta
 2026-12-23T08:16:04+00:00,2026-12-23,scanner,MORROW.ST,volume_spike,SE,18.3200,"{""rvol"": 3.0, ""pct"": 2.1}"
 2026-12-23T14:31:02+00:00,2026-12-23,scanner,AMD,big_move,US,470.0800,"{""pct"": -6.9}"
 2026-12-28T09:15:50+00:00,2026-12-28,scanner,BULTEN.ST,volume_spike,SE,93.1000,"{""rvol"": 4.1, ""pct"": -1.9}"
+2026-12-28T09:30:53+00:00,2026-12-28,scanner,SUS.ST,volume_spike,SE,80.9500,"{""rvol"": 4.0, ""pct"": 1.8}"
+2026-12-28T09:30:55+00:00,2026-12-28,scanner,NANEXA.ST,volume_spike,SE,10.1400,"{""rvol"": 3.2, ""pct"": 1.5}"
