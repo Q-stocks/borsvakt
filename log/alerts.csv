@@ -1579,3 +1579,4 @@ ts,date,module,ticker,kind,market,price,meta
 2026-12-28T22:59:19+00:00,2026-12-28,exits,SCST.ST,ma50_break,SE,166.2000,"{""sma50"": 182.516, ""sma200"": 155.4627, ""dd_pct"": -17.31}"
 2026-12-28T22:59:19+00:00,2026-12-28,exits,SPRINT.ST,ma200_break,SE,2.5800,"{""sma50"": 3.3262, ""sma200"": 3.3483, ""dd_pct"": -36.3}"
 2026-12-29T08:30:56+00:00,2026-12-29,scanner,HTRO.ST,volume_spike,SE,41.6500,"{""rvol"": 3.1, ""pct"": 1.8}"
+2026-12-29T09:01:07+00:00,2026-12-29,scanner,KJELL.ST,volume_spike,SE,19.0000,"{""rvol"": 7.7, ""pct"": -2.1}"
