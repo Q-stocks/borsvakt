@@ -1580,3 +1580,4 @@ ts,date,module,ticker,kind,market,price,meta
 2026-12-28T22:59:19+00:00,2026-12-28,exits,SPRINT.ST,ma200_break,SE,2.5800,"{""sma50"": 3.3262, ""sma200"": 3.3483, ""dd_pct"": -36.3}"
 2026-12-29T08:30:56+00:00,2026-12-29,scanner,HTRO.ST,volume_spike,SE,41.6500,"{""rvol"": 3.1, ""pct"": 1.8}"
 2026-12-29T09:01:07+00:00,2026-12-29,scanner,KJELL.ST,volume_spike,SE,19.0000,"{""rvol"": 7.7, ""pct"": -2.1}"
+2026-12-29T15:01:08+00:00,2026-12-29,scanner,NANEXA.ST,big_move,SE,10.6000,"{""pct"": 6.7}"
