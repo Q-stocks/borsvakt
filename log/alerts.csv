@@ -1581,3 +1581,5 @@ ts,date,module,ticker,kind,market,price,meta
 2026-12-29T08:30:56+00:00,2026-12-29,scanner,HTRO.ST,volume_spike,SE,41.6500,"{""rvol"": 3.1, ""pct"": 1.8}"
 2026-12-29T09:01:07+00:00,2026-12-29,scanner,KJELL.ST,volume_spike,SE,19.0000,"{""rvol"": 7.7, ""pct"": -2.1}"
 2026-12-29T15:01:08+00:00,2026-12-29,scanner,NANEXA.ST,big_move,SE,10.6000,"{""pct"": 6.7}"
+2026-12-30T00:52:59+00:00,2026-12-30,exits,AMD,ma50_break,US,476.9500,"{""sma50"": 482.8464, ""sma200"": 460.9277, ""dd_pct"": -26.56}"
+2026-12-30T00:53:34+00:00,2026-12-30,breakout,VICO.ST,breakout,SE,12.0800,"{""rvol"": 2.9, ""run_up"": 0.318}"
