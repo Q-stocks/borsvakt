@@ -1585,3 +1585,4 @@ ts,date,module,ticker,kind,market,price,meta
 2026-12-30T00:53:34+00:00,2026-12-30,breakout,VICO.ST,breakout,SE,12.0800,"{""rvol"": 2.9, ""run_up"": 0.318}"
 2026-12-30T08:01:06+00:00,2026-12-30,scanner,NANEXA.ST,big_move,SE,10.7200,"{""pct"": 8.0}"
 2026-12-30T08:15:54+00:00,2026-12-30,scanner,SCST.ST,volume_spike,SE,174.6000,"{""rvol"": 3.7, ""pct"": 5.1}"
+2026-12-31T00:01:12+00:00,2026-12-31,exits,KJELL.ST,ma50_break,SE,18.7000,"{""sma50"": 18.732, ""sma200"": 14.306, ""dd_pct"": -5.56}"

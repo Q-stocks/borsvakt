@@ -73,19 +73,19 @@
       "above200": true,
       "gcross": false,
       "rs_up": false,
-      "updated": "2026-12-30"
+      "updated": "2026-12-31"
     },
     "Svensk bank": {
       "above200": true,
       "gcross": true,
       "rs_up": false,
-      "updated": "2026-12-30"
+      "updated": "2026-12-31"
     },
     "US Big Tech": {
       "above200": false,
       "gcross": false,
       "rs_up": false,
-      "updated": "2026-12-30"
+      "updated": "2026-12-31"
     }
   },
   "stock_portfolio": {
@@ -215,7 +215,8 @@
       "0001140361-26-047716",
       "0001140361-26-048649",
       "0001140361-26-048647",
-      "0001140361-26-049485"
+      "0001140361-26-049485",
+      "0001140361-26-049908"
     ],
     "MSFT": [
       "0000789019-26-000135",
@@ -500,12 +501,6 @@
   },
   "drift_portfolio": {
     "USA": {
-      "PG": {
-        "report": "2026-10-22",
-        "surprise": 5.66,
-        "reaction": 6.759909714442114,
-        "entry_logged": "2026-10-22"
-      },
       "AXP": {
         "report": "2026-10-23",
         "surprise": 20.44,
@@ -686,7 +681,8 @@
     "NANEXA.ST:sma50:2026-W53": true,
     "SCST.ST:sma50:2026-W53": true,
     "SPRINT.ST:sma200:2026-W53": true,
-    "AMD:sma50:2026-W53": true
+    "AMD:sma50:2026-W53": true,
+    "KJELL.ST:sma50:2026-W53": true
   },
   "breakout_alerts": {
     "CAT:2026-06-18": true,
