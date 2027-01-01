@@ -11,59 +11,59 @@
   },
   "seen_news": {},
   "regime": {
-    "date": "2026-12-01",
-    "risk_on": false,
+    "date": "2027-01-01",
+    "risk_on": true,
     "inverted": false,
-    "curve_spread": 0.78,
-    "breadth_pct": 62,
-    "stance": "Defensivt: luta dig mot trendföljning och kvalitetsfiltret. Momentum/sektorer kan ge falska utbrott."
+    "curve_spread": 0.89,
+    "breadth_pct": 75,
+    "stance": "Offensivt: momentum, sektorrotation och PEAD har medvind. Trendföljningen ligger kvar som bas."
   },
   "sectors": {
-    "updated": "2026-12-01",
+    "updated": "2027-01-01",
     "held": [
       "US Energy",
       "Hälsovård",
-      "Bank/finans"
+      "Fastighet"
     ],
     "leaders": [
       {
         "name": "US Energy",
-        "r12": 48.4,
+        "r12": 45.8,
         "above": true
       },
       {
         "name": "Hälsovård",
-        "r12": 20.7,
+        "r12": 26.8,
+        "above": true
+      },
+      {
+        "name": "Fastighet",
+        "r12": 1.7,
         "above": true
       },
       {
         "name": "Bank/finans",
-        "r12": 27.7,
+        "r12": 23.5,
         "above": true
       },
       {
         "name": "Industri/teknik",
-        "r12": 3.5,
+        "r12": 5.2,
         "above": true
       },
       {
         "name": "Verkstad",
-        "r12": 19.8,
-        "above": false
-      },
-      {
-        "name": "US Financials",
-        "r12": 4.1,
-        "above": false
-      },
-      {
-        "name": "Fastighet",
-        "r12": -5.8,
+        "r12": 20.2,
         "above": true
       },
       {
         "name": "US Tech",
-        "r12": -5.3,
+        "r12": 0.0,
+        "above": false
+      },
+      {
+        "name": "US Financials",
+        "r12": -3.2,
         "above": false
       }
     ]
@@ -90,51 +90,51 @@
   },
   "stock_portfolio": {
     "Sverige": [
-      "NANEXA.ST",
       "YUBICO.ST",
-      "MORROW.ST",
-      "EGTX.ST",
-      "BULTEN.ST",
+      "MVIR.ST",
+      "NANEXA.ST",
+      "CLAV.ST",
       "SUS.ST",
+      "MORROW.ST",
+      "BULTEN.ST",
+      "EGTX.ST",
       "KJELL.ST",
-      "FMM-B.ST",
-      "BONEX.ST",
-      "SPRINT.ST"
+      "BONEX.ST"
     ],
     "USA": [
+      "CSCO",
+      "PLTR",
       "COP",
       "AMGN",
-      "ABBV",
-      "LLY",
-      "V",
-      "AMD",
+      "DIS",
       "TMO",
-      "MRK",
-      "JNJ",
-      "AAPL"
+      "AMD",
+      "V",
+      "ABBV",
+      "LLY"
     ],
     "Multifaktor-Sverige": [
-      "VIMIAN.ST",
-      "SECT-B.ST",
-      "INSTAL.ST",
-      "ARJO-B.ST",
-      "GETI-B.ST",
-      "HTRO.ST",
       "EMBRAC-B.ST",
-      "INWI.ST",
-      "SWED-A.ST",
-      "CLAS-B.ST"
+      "SECT-B.ST",
+      "VIMIAN.ST",
+      "CLAS-B.ST",
+      "ARJO-B.ST",
+      "SAAB-B.ST",
+      "INSTAL.ST",
+      "GETI-B.ST",
+      "EVO.ST",
+      "VITR.ST"
     ],
     "Sverige Stora": [
       "YUBICO.ST",
+      "CLAV.ST",
       "MORROW.ST",
-      "EGTX.ST",
-      "FMM-B.ST",
-      "BONEX.ST",
       "BTS-B.ST",
+      "MILDEF.ST",
+      "EGTX.ST",
+      "TRUE-B.ST",
+      "BONEX.ST",
       "BRAV.ST",
-      "SCST.ST",
-      "HOFI.ST",
       "VESTUM.ST"
     ]
   },
