@@ -5388,3 +5388,4 @@ scanner:HTRO.ST:volume_spike:2026-12-29,scanner,HTRO.ST,volume_spike,2026-12-29,
 scanner:KJELL.ST:volume_spike:2026-12-29,scanner,KJELL.ST,volume_spike,2026-12-29,SE,1,0.5348,0.0056,0.5291,^OMX
 scanner:NANEXA.ST:big_move:2026-12-29,scanner,NANEXA.ST,big_move,2026-12-29,SE,1,2.0638,0.0056,2.0582,^OMX
 exits:AMD:ma50_break:2026-12-30,exits,AMD,ma50_break,2026-12-30,US,1,-1.4121,-0.8498,-0.5623,SPY
+scanner:LLY:volume_spike:2026-12-02,scanner,LLY,volume_spike,2026-12-02,US,20,-5.9424,-1.7719,-4.1705,SPY
